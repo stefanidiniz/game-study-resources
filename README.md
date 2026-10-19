@@ -41,6 +41,7 @@ Em casos de adições e/ou edições, por favor abra a *issue* ou envie um e-mai
 | Nome | Local | Nível | Link |
 |------|------|------|------|
 | Curso de Game Design com Davi Baptixta | YouTube - Spgame_Lab | Vários | [Acesse aqui](https://www.youtube.com/playlist?list=PLDYX-0C-43N6_p-KhnHMkYyUsaf8cLOj8) |
+| Game Design | Eu Capacito (FIAP) | Básico | [Acesse aqui](https://www.eucapacito.com.br/cursos/game-design/) |
 | Guia do Game Designer | Website - Davi Baptixta | Vários | [Acesse aqui](https://baptixta.github.io/guia-do-game-designer/) |
 
 ## Modelagem 3D
